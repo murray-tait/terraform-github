@@ -65,7 +65,7 @@ resource "github_repository_ruleset" "advent_of_code_main" {
     update                  = true
     deletion                = true
     required_linear_history = false
-    required_signatures     = true
+    required_signatures     = false
 
     pull_request {
       required_review_thread_resolution = true
