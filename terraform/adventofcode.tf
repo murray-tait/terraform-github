@@ -61,16 +61,19 @@ resource "github_repository_ruleset" "advent_of_code_main" {
   }
 
   rules {
-    creation                = true
-    update                  = true
-    deletion                = true
-    required_linear_history = false
-    required_signatures     = false
+    creation                      = true
+    update                        = true
+    deletion                      = true
+    required_linear_history       = false
+    required_signatures           = false
+    update_allows_fetch_and_merge = false
 
     pull_request {
       required_review_thread_resolution = true
       require_last_push_approval        = true
       required_approving_review_count   = 1
+      dismiss_stale_reviews_on_push     = false
+      require_code_owner_review         = false
     }
   }
 }
