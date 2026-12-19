@@ -61,12 +61,12 @@ resource "github_repository_ruleset" "advent_of_code_main" {
   }
 
   rules {
-    creation                      = true
-    update                        = true
-    deletion                      = true
-    required_linear_history       = false
+    creation                      = false
+    update                        = false
+    deletion                      = false
+    required_linear_history       = true
     required_signatures           = false
-    update_allows_fetch_and_merge = false
+    update_allows_fetch_and_merge = true
 
     pull_request {
       required_review_thread_resolution = true
