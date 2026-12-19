@@ -126,7 +126,7 @@ jobs:
 
       - name: Deploy
         id: terraform-deploy
-        uses: murray-tait/gha/.github/actions/deploy@main
+        uses: murray-tait/gha/.github/actions/deploy@v1.0.0-rc1
         with:
           checkout-ref: ${{ github.event.inputs.tag || github.sha }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
